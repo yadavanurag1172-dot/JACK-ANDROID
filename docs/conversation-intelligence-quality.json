@@ -1,0 +1,7 @@
+﻿{
+  "profile": "qwen25-3b-q4km",
+  "realSelectionBefore": "a519c51b-c12c-4b4f-9699-fb66abb9b07e.gguf",
+  "sampling": "SamplingConfig(temperature=0.6, topK=40, topP=0.9, minP=0.05, repeatPenalty=1.05)",
+  "observations": [],
+  "loadState": "Error(code=LOW_MEMORY, detail=Qwen2.5-3B-Instruct needs an estimated 3487 MiB available including weights, KV cache, compute, app overhead and reserve; 2590 MiB available. Close other apps or select the 0.5B fallback.)"
+}

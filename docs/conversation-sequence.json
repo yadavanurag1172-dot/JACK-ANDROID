@@ -1,0 +1,42 @@
+﻿[
+  {
+    "user": "Hi Jack.",
+    "assistant": "Hello! How can I assist you today?",
+    "error": null,
+    "promptTokens": 124,
+    "generatedTokens": 9,
+    "trimmedTurns": 0,
+    "elapsedMs": 3765,
+    "template": "embedded"
+  },
+  {
+    "user": "Mera naam Anurag hai.",
+    "assistant": "Mera naam Anurag hai.",
+    "error": null,
+    "promptTokens": 196,
+    "generatedTokens": 8,
+    "trimmedTurns": 0,
+    "elapsedMs": 5746,
+    "template": "embedded"
+  },
+  {
+    "user": "Mera naam kya hai?",
+    "assistant": "Aapka naam Anurag hai.",
+    "error": null,
+    "promptTokens": 228,
+    "generatedTokens": 9,
+    "trimmedTurns": 0,
+    "elapsedMs": 6625,
+    "template": "embedded"
+  },
+  {
+    "user": "Tumhara naam kya hai?",
+    "assistant": "Mera naam JACK hai.",
+    "error": null,
+    "promptTokens": 245,
+    "generatedTokens": 6,
+    "trimmedTurns": 0,
+    "elapsedMs": 7009,
+    "template": "embedded"
+  }
+]
